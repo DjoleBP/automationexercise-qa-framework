@@ -1,6 +1,0 @@
-INFO     utils.api_client:api_client.py:53 POST https://automationexercise.com/api/createAccount data={'name': 'John Harris', 'email': 'qaframework_0eb2646cc8@mailinator.com', 'password': '***', 'title': 'Mr', 'birth_date': '15', 'birth_month': '1', 'birth_year': '1990', 'firstname': 'Melissa', 'lastname': 'Hughes', 'company': 'Patrick, Jackson and Neal', 'address1': '744 Travis Estate', 'address2': 'Suite 512', 'country': 'Canada', 'zipcode': '73661', 'state': 'Manitoba', 'city': 'Brandonshire', 'mobile_number': '9292592446'}
-INFO     utils.api_client:api_client.py:57 POST https://automationexercise.com/api/createAccount -> HTTP 200 body={"responseCode": 201, "message": "User created!"}
-INFO     utils.api_client:api_client.py:53 POST https://automationexercise.com/api/verifyLogin data={'email': 'qaframework_0eb2646cc8@mailinator.com', 'password': '***'}
-INFO     utils.api_client:api_client.py:57 POST https://automationexercise.com/api/verifyLogin -> HTTP 200 body={"responseCode": 200, "message": "User exists!"}
-INFO     utils.api_client:api_client.py:53 DELETE https://automationexercise.com/api/deleteAccount data={'email': 'qaframework_0eb2646cc8@mailinator.com', 'password': '***'}
-INFO     utils.api_client:api_client.py:57 DELETE https://automationexercise.com/api/deleteAccount -> HTTP 200 body={"responseCode": 200, "message": "Account deleted!"}
