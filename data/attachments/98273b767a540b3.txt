@@ -1,0 +1,6 @@
+INFO     utils.api_client:api_client.py:53 POST https://automationexercise.com/api/createAccount data={'name': 'Dr. Jeanette Barton MD', 'email': 'qaframework_1fe4dc33d4@mailinator.com', 'password': '***', 'title': 'Mr', 'birth_date': '9', 'birth_month': '2', 'birth_year': '1980', 'firstname': 'David', 'lastname': 'Turner', 'company': 'Allen and Sons', 'address1': '01220 Jason Lodge', 'address2': 'Apt. 147', 'country': 'Canada', 'zipcode': '09008', 'state': 'Nova Scotia', 'city': 'South Williamchester', 'mobile_number': '0843334311'}
+INFO     utils.api_client:api_client.py:57 POST https://automationexercise.com/api/createAccount -> HTTP 200 body={"responseCode": 201, "message": "User created!"}
+INFO     utils.api_client:api_client.py:53 POST https://automationexercise.com/api/verifyLogin data={'email': 'qaframework_1fe4dc33d4@mailinator.com', 'password': '***'}
+INFO     utils.api_client:api_client.py:57 POST https://automationexercise.com/api/verifyLogin -> HTTP 200 body={"responseCode": 200, "message": "User exists!"}
+INFO     utils.api_client:api_client.py:53 DELETE https://automationexercise.com/api/deleteAccount data={'email': 'qaframework_1fe4dc33d4@mailinator.com', 'password': '***'}
+INFO     utils.api_client:api_client.py:57 DELETE https://automationexercise.com/api/deleteAccount -> HTTP 200 body={"responseCode": 200, "message": "Account deleted!"}
